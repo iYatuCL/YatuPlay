@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  8,
-    "versionName":  "0.2.5",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.5/YatuPlay-0.2.5.apk",
-    "sha256":  "8999a57f4fc296ef00cb86bdce63d22a7ce9d6e0df1c1bf5e1a41c85f80311b9",
-    "notas":  "Prueba de actualizacion en celular: verifica que el cuadro y el boton Actualizar encajen bien en pantalla.",
+    "versionCode":  9,
+    "versionName":  "0.2.6",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.6/YatuPlay-0.2.6.apk",
+    "sha256":  "8f7986f1a80eec44e4812ad506bd21ddd6c43bf6249ac655c3763f4af7305fca",
+    "notas":  "Corrige fallo en peliculas 4K y audio estereo en decos sin AC3 por hardware (WOM SEI500W y similares), manteniendo decodificacion HEVC 4K por hardware y telemetria YatuPanel.",
     "obligatoria":  false
 }
