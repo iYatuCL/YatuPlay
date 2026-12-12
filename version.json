@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  6,
-    "versionName":  "0.2.3",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.3/YatuPlay-0.2.3.apk",
-    "sha256":  "318e1a8fe8803106822dfd5849be7658cdcbe8cbbbf4ad1431a0c0cbe3ca0a8a",
-    "notas":  "Reproduccion fluida por hardware en peliculas 4K HEVC sin perder calidad de imagen.",
+    "versionCode":  7,
+    "versionName":  "0.2.4",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.4/YatuPlay-0.2.4.apk",
+    "sha256":  "deed2df44077bc2200b3a149cf6474a3e939cd58609a126d9db92f89b666f13b",
+    "notas":  "Cuadro de actualizacion adaptado a pantallas de celular + decodificacion por hardware en 4K HEVC.",
     "obligatoria":  false
 }
