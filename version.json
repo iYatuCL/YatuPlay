@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  7,
-    "versionName":  "0.2.4",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.4/YatuPlay-0.2.4.apk",
-    "sha256":  "deed2df44077bc2200b3a149cf6474a3e939cd58609a126d9db92f89b666f13b",
-    "notas":  "Cuadro de actualizacion adaptado a pantallas de celular + decodificacion por hardware en 4K HEVC.",
+    "versionCode":  8,
+    "versionName":  "0.2.5",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.5/YatuPlay-0.2.5.apk",
+    "sha256":  "8999a57f4fc296ef00cb86bdce63d22a7ce9d6e0df1c1bf5e1a41c85f80311b9",
+    "notas":  "Prueba de actualizacion en celular: verifica que el cuadro y el boton Actualizar encajen bien en pantalla.",
     "obligatoria":  false
 }
