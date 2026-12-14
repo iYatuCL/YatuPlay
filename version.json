@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  9,
-    "versionName":  "0.2.6",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.6/YatuPlay-0.2.6.apk",
-    "sha256":  "8f7986f1a80eec44e4812ad506bd21ddd6c43bf6249ac655c3763f4af7305fca",
-    "notas":  "Corrige fallo en peliculas 4K y audio estereo en decos sin AC3 por hardware (WOM SEI500W y similares), manteniendo decodificacion HEVC 4K por hardware y telemetria YatuPanel.",
+    "versionCode":  10,
+    "versionName":  "0.2.7",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.7/YatuPlay-0.2.7.apk",
+    "sha256":  "8414d6c843d75e5320c9dd0cdca6dbc66aa60b49672acddb38f9b90635a90990",
+    "notas":  "Mejora el cambio de lista desde Gist (sin cache vieja, reemplazo atomico sin tener que borrar datos de la app), corrige boton Sincronizar y agrega opcion de limpiar cache en Ajustes.",
     "obligatoria":  false
 }
