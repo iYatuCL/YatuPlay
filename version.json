@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  11,
-    "versionName":  "0.2.8",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.8/YatuPlay-0.2.8.apk",
-    "sha256":  "1587c979206ba59241862c5f453407f7c9952b2b23d1142c48f8ee81192d2710",
-    "notas":  "Agrega sistema de Me gusta / Me encanto / No es para mi estilo Netflix al terminar peliculas y en las fichas, con filas personalizadas Recomendadas para ti y Porque te gusto.",
+    "versionCode":  12,
+    "versionName":  "0.2.9",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.9/YatuPlay-0.2.9.apk",
+    "sha256":  "0a6d8f2c61e47f892df4d9e6d996c85d65846b25e7aaf535139fac672c3f446a",
+    "notas":  "Corrige colores lavados/pastel en peliculas 4K HDR con deteccion automatica de HDR10/HLG/BT.2020 hacia salida nativa por hardware a 60 fps, manteniendo nitidez adaptativa en SDR y modo respaldo GPU HDR a SDR.",
     "obligatoria":  false
 }
