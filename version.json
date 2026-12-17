@@ -1,9 +1,9 @@
 {
     "applicationId":  "com.yatu.play",
-    "versionCode":  10,
-    "versionName":  "0.2.7",
-    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.7/YatuPlay-0.2.7.apk",
-    "sha256":  "8414d6c843d75e5320c9dd0cdca6dbc66aa60b49672acddb38f9b90635a90990",
-    "notas":  "Mejora el cambio de lista desde Gist (sin cache vieja, reemplazo atomico sin tener que borrar datos de la app), corrige boton Sincronizar y agrega opcion de limpiar cache en Ajustes.",
+    "versionCode":  11,
+    "versionName":  "0.2.8",
+    "url":  "https://github.com/iYatuCL/YatuPlay/releases/download/v0.2.8/YatuPlay-0.2.8.apk",
+    "sha256":  "1587c979206ba59241862c5f453407f7c9952b2b23d1142c48f8ee81192d2710",
+    "notas":  "Agrega sistema de Me gusta / Me encanto / No es para mi estilo Netflix al terminar peliculas y en las fichas, con filas personalizadas Recomendadas para ti y Porque te gusto.",
     "obligatoria":  false
 }
